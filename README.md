@@ -265,8 +265,8 @@ student.dat
 
 ## 👤 Author
 
-**Gopi Shankar V**
-GitHub: [@Gopi-Shankar-V](https://github.com/Gopi-Shankar-V)
+**Shreya DG**
+GitHub: [@Shreya-DG](https://github.com/Shreya-DG)
 
 ---
 
